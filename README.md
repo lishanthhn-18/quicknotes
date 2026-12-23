@@ -1,7 +1,7 @@
 # 📝 QuickNotes — MERN Stack Application
 [![SpectreDoc](http://localhost:5000/api/badges/repo/lishanthhn-18%2Fquicknotes)](https://github.com/lishanthhn-18/quicknotes)
 A full-stack note-taking app built with MongoDB, Express, React, and Node.js.
-hi there today is mt project review 
+hi there today is mt project review
 ## Features
 - User registration & login with JWT authentication
 - Create, edit, delete, and pin notes
